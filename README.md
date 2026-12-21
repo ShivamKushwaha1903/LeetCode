@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0217-contains-duplicate) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0347-top-k-frequent-elements) |
@@ -115,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0001-two-sum) |
 | [0076-minimum-window-substring](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0347-top-k-frequent-elements) |
@@ -128,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
 |  |
@@ -140,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
@@ -204,4 +209,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0933-number-of-recent-calls) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ShivamKushwaha1903/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
